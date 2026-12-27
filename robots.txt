@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dumfriesbinblasters.co.uk/sitemap.xml
