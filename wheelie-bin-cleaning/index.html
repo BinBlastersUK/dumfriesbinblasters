@@ -1,21 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Wheelie Bin Cleaning Dumfries | Dumfries Bin Blasters</title>
 
-<meta
-  name="description"
-  content="Residential and commercial wheelie bin cleaning across Dumfries and surrounding areas. Regular and one-off cleans, sanitising and optional fresh scent."
->
+<meta name="description" content="Residential and commercial wheelie bin cleaning across Dumfries and surrounding areas. Regular and one-off cleans, sanitising and optional fresh scent.">
 
-<link
-  href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap"
-  rel="stylesheet"
->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
 
 <script type="application/ld+json">
 {
@@ -29,13 +22,7 @@
     "telephone": "07935739514",
     "email": "dumfriesbinblasters@outlook.com"
   },
-  "areaServed": [
-    "Dumfries",
-    "Lockerbie",
-    "Lochmaben",
-    "Thornhill",
-    "Hightae"
-  ],
+  "areaServed": ["Dumfries", "Lockerbie", "Lochmaben", "Thornhill", "Hightae"],
   "description": "Residential and commercial wheelie bin cleaning across Dumfries and surrounding areas, including regular and one-off cleans."
 }
 </script>
@@ -49,13 +36,9 @@
   --green:#5FAF18;
 }
 
-*{
-  box-sizing:border-box;
-}
+*{box-sizing:border-box}
 
-html{
-  scroll-behavior:smooth;
-}
+html{scroll-behavior:smooth}
 
 body{
   margin:0;
@@ -70,9 +53,9 @@ body{
   padding:0 20px;
 }
 
-.center{
-  text-align:center;
-}
+.center{text-align:center}
+
+section[id]{scroll-margin-top:90px}
 
 /* HEADER */
 
@@ -88,6 +71,7 @@ body{
   justify-content:space-between;
   align-items:center;
   padding:12px 0;
+  gap:8px;
 }
 
 .site-brand{
@@ -97,7 +81,7 @@ body{
 }
 
 .site-name a{
-  color:#ffffff;
+  color:#fff;
   text-decoration:none;
   font-weight:900;
   font-size:20px;
@@ -116,11 +100,12 @@ body{
   display:flex;
   align-items:center;
   gap:10px;
+  flex-shrink:0;
 }
 
 .mobile-call{
   display:none;
-  color:#ffffff;
+  color:#fff;
   background:var(--green);
   text-decoration:none;
   font-weight:900;
@@ -130,9 +115,7 @@ body{
   white-space:nowrap;
 }
 
-.nav{
-  z-index:30;
-}
+.nav{z-index:30}
 
 .nav a{
   margin:0 10px;
@@ -154,12 +137,12 @@ body{
 
 .button--primary{
   background:var(--green);
-  color:#ffffff;
+  color:#fff;
 }
 
 .button--secondary{
   border:2px solid var(--green);
-  color:#ffffff;
+  color:#fff;
   margin-left:8px;
 }
 
@@ -198,32 +181,26 @@ body{
   justify-content:center;
   gap:8px;
   background:#111;
-  color:#ffffff;
+  color:#fff;
   padding:10px 18px;
   border-radius:999px;
   font-weight:900;
   margin-bottom:22px;
 }
 
-.hero-badge span{
-  color:#7ed321;
-}
+.hero-badge span{color:#7ed321}
 
 .local-trust{
-  font-size:15px !important;
+  font-size:15px!important;
   font-weight:700;
   color:var(--green);
 }
 
-/* SECTIONS */
+/* SECTIONS AND CARDS */
 
-.section{
-  padding:56px 0;
-}
+.section{padding:56px 0}
 
-.section--tint{
-  background:var(--tint);
-}
+.section--tint{background:var(--tint)}
 
 .section-intro{
   margin-top:0;
@@ -232,33 +209,27 @@ body{
   line-height:1.6;
 }
 
-/* CARDS */
-
 .cards{
   display:grid;
   gap:18px;
 }
 
 @media(min-width:860px){
-
   .cards{
-    grid-template-columns:repeat(3,1fr);
+    grid-template-columns:repeat(3,minmax(0,1fr));
   }
-
 }
 
 .card{
   background:#181818;
-  color:#ffffff;
+  color:#fff;
   border:1px solid #2d2d2d;
   border-radius:18px;
   padding:24px;
   box-shadow:0 10px 24px rgba(0,0,0,.28);
 }
 
-.card h3{
-  color:#ffffff;
-}
+.card h3{color:#fff}
 
 .card p{
   color:#d4d4d4;
@@ -269,6 +240,41 @@ body{
   font-size:32px;
   font-weight:900;
   color:var(--green);
+}
+
+.price-unit{
+  font-size:15px;
+  font-weight:600;
+  color:#fff;
+}
+
+.scent-price{
+  font-size:14px;
+  font-weight:700;
+  color:#7ed321!important;
+}
+
+.popular{
+  color:#7ed321!important;
+  font-weight:700;
+  font-size:13px;
+  margin:0 0 10px;
+}
+
+.price-heading{margin-top:38px}
+
+.pricing-action{margin-top:24px}
+
+@media(min-width:620px){
+  .regular-prices{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(min-width:1000px){
+  .regular-prices{
+    grid-template-columns:repeat(4,minmax(0,1fr));
+  }
 }
 
 /* CHECK LIST */
@@ -294,32 +300,188 @@ body{
   font-weight:900;
 }
 
-/* GALLERY */
+/* BEFORE AND AFTER GALLERIES */
 
-.gallery-note{
-  color:#d4d4d4;
-  line-height:1.6;
+.bin-gallery-block{
+  margin-top:26px;
+  min-width:0;
 }
+
+.bin-gallery-block + .bin-gallery-block{
+  margin-top:42px;
+}
+
+.bin-gallery{
+  display:flex;
+  align-items:flex-start;
+  gap:18px;
+  overflow-x:auto;
+  overflow-y:hidden;
+  scroll-snap-type:x mandatory;
+  scroll-behavior:smooth;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+}
+
+.bin-gallery::-webkit-scrollbar{
+  display:none;
+}
+
+.bin-pair{
+  flex:0 0 100%;
+  min-width:0;
+  scroll-snap-align:start;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:start;
+  gap:12px;
+  background:#181818;
+  border:1px solid #333;
+  border-radius:18px;
+  padding:16px;
+}
+
+.bin-photo{
+  margin:0;
+  min-width:0;
+}
+
+.bin-photo img{
+  display:block;
+  width:100%;
+  height:360px;
+  object-fit:contain;
+  background:#111;
+  border-radius:12px;
+}
+
+.bin-photo figcaption{
+  text-align:center;
+  font-weight:900;
+  padding:10px 0 4px;
+}
+
+.bin-before{color:#ff7777}
+
+.bin-after{color:#7ed321}
+
+.bin-gallery-controls{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:22px;
+  margin-top:12px;
+}
+
+.bin-prev,
+.bin-next{
+  background:var(--green);
+  color:#fff;
+  border:none;
+  border-radius:50%;
+  width:42px;
+  height:42px;
+  font-size:24px;
+  font-weight:900;
+  cursor:pointer;
+}
+
+.bin-prev:disabled,
+.bin-next:disabled{
+  opacity:.4;
+  cursor:default;
+}
+
+.bin-slide-count{
+  font-size:15px;
+  font-weight:900;
+  color:#fff;
+}
+
+.bin-progress{
+  width:100%;
+  height:5px;
+  background:#333;
+  border-radius:10px;
+  margin-top:16px;
+  overflow:hidden;
+}
+
+.bin-progress-fill{
+  height:100%;
+  background:var(--green);
+  border-radius:10px;
+  transition:width .3s ease;
+}
+
+.bin-gallery-hint{
+  text-align:center;
+  color:#bbb;
+  font-size:14px;
+  margin:10px 0 0;
+}
+
+@media(max-width:600px){
+
+  .bin-pair{
+    grid-template-columns:1fr;
+  }
+
+  .bin-photo img{
+    height:auto;
+    max-height:420px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+  html,.bin-gallery{scroll-behavior:auto}
+  .bin-progress-fill{transition:none}
+}
+
+/* REVIEWS */
+
+.review-slider{
+  display:flex;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  gap:20px;
+  padding-bottom:10px;
+}
+
+.review-card{
+  scroll-snap-align:start;
+  flex:0 0 260px;
+  background:#1a1a1a;
+  border:3px solid #65c312;
+  padding:18px;
+  border-radius:12px;
+  box-shadow:0 4px 14px #0002;
+  font-size:15px;
+  color:#fff;
+}
+
+.review-stars,
+.review-name{
+  color:var(--green);
+  font-weight:700;
+}
+
+.review-name{margin-top:8px}
 
 /* AREAS */
 
-.area-list{
-  padding-left:24px;
-}
+.area-list{padding-left:24px}
 
-.area-list li{
-  margin-bottom:10px;
-}
+.area-list li{margin-bottom:10px}
 
-.area-list li::marker{
-  color:var(--green);
-}
+.area-list li::marker{color:var(--green)}
 
 /* FOOTER */
 
 .site-footer{
   padding:30px 0;
-  background:#111111;
+  background:#111;
 }
 
 .footer-links{
@@ -340,7 +502,7 @@ body{
   right:20px;
   z-index:9999;
   background:var(--green);
-  color:#ffffff;
+  color:#fff;
   font-weight:900;
   font-size:16px;
   padding:14px 22px;
@@ -364,7 +526,7 @@ body{
   display:block;
   width:26px;
   height:3px;
-  background:#ffffff;
+  background:#fff;
   margin:5px 0;
   border-radius:2px;
 }
@@ -383,36 +545,31 @@ body{
   pointer-events:auto;
 }
 
-body.menu-open{
-  overflow:hidden;
-}
+body.menu-open{overflow:hidden}
 
 @media(max-width:900px){
 
-  .header-phone{
-    display:none;
-  }
+  .header-phone{display:none}
 
-  .mobile-call{
-    display:inline-block;
-  }
+  .site-name a{font-size:18px}
 
-  .menu-toggle{
-    display:block;
-  }
+  .mobile-call{display:inline-block}
+
+  .menu-toggle{display:block}
 
   .nav{
     position:absolute;
     top:100%;
     left:0;
     right:0;
-    background:#111111;
+    background:#111;
     border-bottom:2px solid #5cc400;
     display:flex;
     flex-direction:column;
     align-items:center;
     max-height:0;
     overflow:hidden;
+    visibility:hidden;
     transition:max-height .35s ease;
   }
 
@@ -423,19 +580,18 @@ body.menu-open{
 
   .nav.open{
     max-height:560px;
+    visibility:visible;
   }
 
 }
 
 @media(min-width:901px){
-
   .nav{
     display:flex;
     position:static;
     max-height:none;
     flex-direction:row;
   }
-
 }
 
 @media(max-width:768px){
@@ -455,7 +611,6 @@ body.menu-open{
 }
 
 </style>
-
 </head>
 
 <body>
@@ -469,17 +624,10 @@ body.menu-open{
     <div class="site-brand">
 
       <div class="site-name">
-
-        <a href="/">
-          Dumfries Bin Blasters
-        </a>
-
+        <a href="/">Dumfries Bin Blasters</a>
       </div>
 
-      <a
-        class="header-phone"
-        href="tel:07935739514"
-      >
+      <a class="header-phone" href="tel:07935739514">
         📞 07935 739514
       </a>
 
@@ -487,45 +635,30 @@ body.menu-open{
 
     <div class="header-actions">
 
-      <a
-        class="mobile-call"
-        href="tel:07935739514"
-      >
+      <a class="mobile-call" href="tel:07935739514">
         📞 Call
       </a>
 
-      <button
-        class="menu-toggle"
+      <button type="button" class="menu-toggle"
         aria-label="Open menu"
-      >
+        aria-expanded="false"
+        aria-controls="main-nav">
+
         <span></span>
         <span></span>
         <span></span>
+
       </button>
 
     </div>
 
-    <nav class="nav">
+    <nav class="nav" id="main-nav">
 
-      <a href="/">
-        Home
-      </a>
-
-      <a href="/#services">
-        Services
-      </a>
-
-      <a href="/#reviews">
-        Reviews
-      </a>
-
-      <a href="/#areas">
-        Areas
-      </a>
-
-      <a href="https://book.dumfriesbinblasters.co.uk">
-        Book Now
-      </a>
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#areas">Areas</a>
+      <a href="https://book.dumfriesbinblasters.co.uk">Book Now</a>
 
     </nav>
 
@@ -544,11 +677,7 @@ body.menu-open{
   <div class="container">
 
     <div class="hero-badge">
-
-      <span>★★★★★</span>
-
-      Rated 5.0 on Google
-
+      <span>★★★★★</span> Rated 5.0 on Google
     </div>
 
     <h1>
@@ -556,19 +685,20 @@ body.menu-open{
     </h1>
 
     <p>
-      Regular and one-off residential and commercial wheelie-bin
-      cleaning after collection.
+      Regular and one-off residential and commercial wheelie-bin cleaning after collection.
     </p>
 
     <p class="local-trust">
       Join hundreds of happy customers across Dumfries &amp; surrounding areas.
     </p>
 
-    <a
-      class="button button--primary"
-      href="https://book.dumfriesbinblasters.co.uk"
-    >
+    <a class="button button--primary"
+      href="https://book.dumfriesbinblasters.co.uk">
       Book Wheelie Bin Cleaning
+    </a>
+
+    <a class="button button--secondary" href="#pricing">
+      View Prices
     </a>
 
   </div>
@@ -581,57 +711,29 @@ body.menu-open{
 
   <div class="container">
 
-    <h2>
-       Professional Wheelie Bin Cleaning
-    </h2>
+    <h2>Professional Wheelie Bin Cleaning</h2>
 
     <p class="section-intro">
-
       Dumfries Bin Blasters provides regular and one-off wheelie-bin
       cleaning for residential customers, alongside commercial and
-      large-bin cleaning.
-
-      Bins are cleaned after collection and pressure washed,
-      sanitised and deodorised.
-
+      large-bin cleaning. Bins are pressure washed inside and out
+      and sanitised after collection.
     </p>
 
     <ul class="check-list">
 
-      <li>
-        Residential wheelie-bin cleaning
-      </li>
-
-      <li>
-        Commercial and large-bin cleaning
-      </li>
-
-      <li>
-        Regular cleaning plans
-      </li>
-
-      <li>
-        One-off bin cleaning
-      </li>
-
-      <li>
-        Internal and external pressure washing
-      </li>
-
-      <li>
-        Sanitising treatment
-      </li>
-
-      <li>
-        Optional fresh scent on residential cleans
-      </li>
+      <li>Residential wheelie-bin cleaning</li>
+      <li>Commercial and large-bin cleaning</li>
+      <li>Regular cleaning plans</li>
+      <li>One-off bin cleaning</li>
+      <li>Internal and external pressure washing</li>
+      <li>Sanitising treatment</li>
+      <li>Optional fresh scent on residential cleans</li>
 
     </ul>
 
-    <a
-      class="button button--primary"
-      href="https://book.dumfriesbinblasters.co.uk"
-    >
+    <a class="button button--primary"
+      href="https://book.dumfriesbinblasters.co.uk">
       Book a Bin Clean
     </a>
 
@@ -641,53 +743,36 @@ body.menu-open{
 
 <!-- HOW WE CLEAN -->
 
-<section class="section">
+<section id="bin-cleaning" class="section">
 
   <div class="container">
 
-    <h2>
-      How We Clean Your Wheelie Bins
-    </h2>
+    <h2>How We Clean Your Wheelie Bins</h2>
 
     <div class="cards">
 
       <div class="card">
-
-        <h3>
-           Deep Clean
-        </h3>
-
+        <h3>Deep Clean</h3>
         <p>
           Bins are pressure washed inside and out to remove grime,
           dirt and residue.
         </p>
-
       </div>
 
       <div class="card">
-
-        <h3>
-           Sanitise
-        </h3>
-
+        <h3>Sanitise</h3>
         <p>
           A sanitising treatment is applied to help reduce bacteria
           and unpleasant smells.
         </p>
-
       </div>
 
       <div class="card">
-
-        <h3>
-           Deodorise
-        </h3>
-
+        <h3>Deodorise</h3>
         <p>
           Fresh bin scent is available as an optional add-on for
           residential bin cleans.
         </p>
-
       </div>
 
     </div>
@@ -698,153 +783,139 @@ body.menu-open{
 
 <!-- PRICING -->
 
-<section class="section section--tint">
+<section id="pricing" class="section section--tint">
 
   <div class="container">
 
-    <h2>
-      Wheelie Bin Cleaning Prices
-    </h2>
+    <h2>Wheelie Bin Cleaning Prices</h2>
 
-    <h3>
-      Regular Cleaning
-    </h3>
+    <h3>Regular Cleaning</h3>
 
     <p class="section-intro">
       Bins are cleaned after collection based on your council
-      collection schedule.
+      collection schedule. Optional fresh scent can be added
+      when booking.
     </p>
 
-    <div class="cards">
+    <div class="cards regular-prices">
 
       <div class="card">
-<p style="color:#7ed321;font-weight:700;font-size:13px;margin:0 0 10px;">
-  ⭐ MOST POPULAR
-</p>
-        <h3>
-          Basic Clean
-        </h3>
+
+        <p class="popular">⭐ MOST POPULAR</p>
+
+        <h3>Basic Clean</h3>
 
         <div class="price">
-          £9
-          <span style="font-size:16px;font-weight:500;">
-            per clean
-          </span>
+          £9 <span class="price-unit">per clean</span>
         </div>
 
-        <p>
-          1 bin • per clean
-        </p>
+        <p>1 bin • per clean</p>
+
+        <p class="scent-price">£10 with fresh scent</p>
 
       </div>
 
       <div class="card">
 
-        <h3>
-          Combo Clean
-        </h3>
+        <h3>Combo Clean</h3>
 
         <div class="price">
-          £14
-          <span style="font-size:16px;font-weight:500;">
-            per clean
-          </span>
+          £14 <span class="price-unit">per clean</span>
         </div>
 
-        <p>
-          Any 2 bins • per clean
-        </p>
+        <p>Any 2 bins • per clean</p>
+
+        <p class="scent-price">£16 with fresh scent</p>
 
       </div>
 
       <div class="card">
 
-        <h3>
-          BinCare Standard
-        </h3>
+        <h3>BinCare Standard</h3>
 
         <div class="price">
-          £20
+          £20 <span class="price-unit">per month</span>
         </div>
 
-        <p>
-          3 bins + food caddy • per month
-        </p>
+        <p>3 bins + food caddy • per month</p>
+
+        <p class="scent-price">£24 with fresh scent</p>
 
       </div>
 
       <div class="card">
 
-        <h3>
-          Full BinCare
-        </h3>
+        <h3>Full BinCare</h3>
 
         <div class="price">
-          £24
+          £24 <span class="price-unit">per month</span>
         </div>
 
-        <p>
-          4 bins + food caddy • per month
-        </p>
+        <p>4 bins + food caddy • per month</p>
+
+        <p class="scent-price">£28 with fresh scent</p>
 
       </div>
 
     </div>
 
-    <h3 style="margin-top:45px;">
-      One-Off Cleaning
-    </h3>
+    <h3 class="price-heading">One-Off Cleaning</h3>
 
     <div class="cards">
 
       <div class="card">
 
-        <h3>
-          240L Wheelie Bin
-        </h3>
+        <h3>240L Wheelie Bin</h3>
 
-        <div class="price">
-          £15
-        </div>
+        <div class="price">£15</div>
 
-        <p>
-          One-off residential clean.
-        </p>
+        <p>One-off residential clean.</p>
+
+        <p class="scent-price">£16 with fresh scent</p>
 
       </div>
 
       <div class="card">
 
-        <h3>
-          360L Wheelie Bin
-        </h3>
+        <h3>360L Wheelie Bin</h3>
 
-        <div class="price">
-          £20
-        </div>
+        <div class="price">£20</div>
 
-        <p>
-          One-off residential clean.
-        </p>
+        <p>One-off residential clean.</p>
+
+        <p class="scent-price">£21 with fresh scent</p>
 
       </div>
 
-      <div class="card">
+    </div>
 
-        <h3>
-          Commercial &amp; Large Bins
-        </h3>
+    <h3 class="price-heading">
+      Commercial &amp; Large Bin Cleaning
+    </h3>
 
-        <div class="price">
-          From £25
-        </div>
+    <div class="card">
 
-        <p>
-          Pricing depends on bin size, number of bins and
-          cleaning frequency.
-        </p>
+      <div class="price">From £25</div>
 
-      </div>
+      <p>
+        Cleaning for businesses, flats and shared properties.
+        Quotes are based on bin size, number of bins and
+        cleaning frequency.
+      </p>
+
+      <a class="button button--primary"
+        href="https://book.dumfriesbinblasters.co.uk">
+        Request a Commercial Quote
+      </a>
+
+    </div>
+
+    <div class="pricing-action">
+
+      <a class="button button--primary"
+        href="https://book.dumfriesbinblasters.co.uk">
+        Book Wheelie Bin Cleaning
+      </a>
 
     </div>
 
@@ -852,27 +923,306 @@ body.menu-open{
 
 </section>
 
-<!-- BEFORE AFTER -->
+<!-- BEFORE AND AFTER -->
 
-<section class="section">
+<section id="gallery" class="section">
 
   <div class="container">
 
-    <h2>
-      Wheelie Bin Cleaning Before &amp; After
-    </h2>
+    <h2>Wheelie Bin Cleaning Before &amp; After</h2>
 
-    <p class="gallery-note">
-      View residential and commercial wheelie-bin cleaning
-      before-and-after results on the main Dumfries Bin Blasters website.
+    <p class="section-intro">
+      See the results of residential and commercial wheelie-bin
+      cleaning carried out by Dumfries Bin Blasters.
     </p>
 
-    <a
-      class="button button--secondary"
-      href="/#gallery"
-    >
-      View Before &amp; After Results
-    </a>
+    <!-- RESIDENTIAL GALLERY -->
+
+    <div class="bin-gallery-block">
+
+      <h3>Residential Bin Cleaning</h3>
+
+      <div class="bin-gallery"
+        aria-label="Residential bin cleaning photographs">
+
+        <!-- RESIDENTIAL SLIDE 1 -->
+
+        <div class="bin-pair">
+
+          <figure class="bin-photo">
+            <img src="/ba1_before.jpg"
+              alt="Residential wheelie bin before cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-before">Before</figcaption>
+          </figure>
+
+          <figure class="bin-photo">
+            <img src="/ba1_after.jpg"
+              alt="Residential wheelie bin after cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-after">After</figcaption>
+          </figure>
+
+        </div>
+
+        <!-- RESIDENTIAL SLIDE 2 -->
+
+        <div class="bin-pair">
+
+          <figure class="bin-photo">
+            <img src="/ba2_before.jpg"
+              alt="Residential wheelie bin before cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-before">Before</figcaption>
+          </figure>
+
+          <figure class="bin-photo">
+            <img src="/ba2_after.jpg"
+              alt="Residential wheelie bin after cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-after">After</figcaption>
+          </figure>
+
+        </div>
+
+        <!-- RESIDENTIAL SLIDE 3 -->
+
+        <div class="bin-pair">
+
+          <figure class="bin-photo">
+            <img src="/ba3_before.jpg"
+              alt="Residential wheelie bin before cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-before">Before</figcaption>
+          </figure>
+
+          <figure class="bin-photo">
+            <img src="/ba3_after.jpg"
+              alt="Residential wheelie bin after cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-after">After</figcaption>
+          </figure>
+
+        </div>
+
+        <!-- RESIDENTIAL SLIDE 4 -->
+
+        <div class="bin-pair">
+
+          <figure class="bin-photo">
+            <img src="/ba4_before.jpg"
+              alt="Residential wheelie bin before cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-before">Before</figcaption>
+          </figure>
+
+          <figure class="bin-photo">
+            <img src="/ba4_after.jpg"
+              alt="Residential wheelie bin after cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-after">After</figcaption>
+          </figure>
+
+        </div>
+
+      </div>
+
+      <div class="bin-gallery-controls">
+
+        <button type="button" class="bin-prev"
+          aria-label="Previous residential bin cleaning job"
+          disabled>←</button>
+
+        <span class="bin-slide-count">1 / 4</span>
+
+        <button type="button" class="bin-next"
+          aria-label="Next residential bin cleaning job">→</button>
+
+      </div>
+
+      <div class="bin-progress" aria-hidden="true">
+        <div class="bin-progress-fill" style="width:25%"></div>
+      </div>
+
+      <p class="bin-gallery-hint">
+        Swipe left or right to view more residential bin cleaning jobs.
+      </p>
+
+    </div>
+
+    <!-- COMMERCIAL GALLERY -->
+
+    <div class="bin-gallery-block">
+
+      <h3>Commercial Bin Cleaning</h3>
+
+      <div class="bin-gallery"
+        aria-label="Commercial bin cleaning photographs">
+
+        <!-- COMMERCIAL SLIDE 1 -->
+
+        <div class="bin-pair">
+
+          <figure class="bin-photo">
+            <img src="/commercial1_before.jpg"
+              alt="Commercial bin before cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-before">Before</figcaption>
+          </figure>
+
+          <figure class="bin-photo">
+            <img src="/commercial1_after.jpg"
+              alt="Commercial bin after cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-after">After</figcaption>
+          </figure>
+
+        </div>
+
+        <!-- COMMERCIAL SLIDE 2 -->
+
+        <div class="bin-pair">
+
+          <figure class="bin-photo">
+            <img src="/commercial2_before.jpg"
+              alt="Commercial bin before cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-before">Before</figcaption>
+          </figure>
+
+          <figure class="bin-photo">
+            <img src="/commercial2_after.jpg"
+              alt="Commercial bin after cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-after">After</figcaption>
+          </figure>
+
+        </div>
+
+        <!-- COMMERCIAL SLIDE 3 -->
+
+        <div class="bin-pair">
+
+          <figure class="bin-photo">
+            <img src="/commercial3_before.jpg"
+              alt="Commercial bin before cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-before">Before</figcaption>
+          </figure>
+
+          <figure class="bin-photo">
+            <img src="/commercial3_after.jpg"
+              alt="Commercial bin after cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-after">After</figcaption>
+          </figure>
+
+        </div>
+
+        <!-- COMMERCIAL SLIDE 4 -->
+
+        <div class="bin-pair">
+
+          <figure class="bin-photo">
+            <img src="/commercial4_before.jpg"
+              alt="Commercial bin before cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-before">Before</figcaption>
+          </figure>
+
+          <figure class="bin-photo">
+            <img src="/commercial4_after.jpg"
+              alt="Commercial bin after cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-after">After</figcaption>
+          </figure>
+
+        </div>
+
+        <!-- COMMERCIAL SLIDE 5 -->
+
+        <div class="bin-pair">
+
+          <figure class="bin-photo">
+            <img src="/commercial5_before.jpg"
+              alt="Commercial bin before cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-before">Before</figcaption>
+          </figure>
+
+          <figure class="bin-photo">
+            <img src="/commercial5_after.jpg"
+              alt="Commercial bin after cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-after">After</figcaption>
+          </figure>
+
+        </div>
+
+        <!-- COMMERCIAL SLIDE 6 -->
+
+        <div class="bin-pair">
+
+          <figure class="bin-photo">
+            <img src="/commercial6_before_front.jpg"
+              alt="Commercial bin before cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-before">Before</figcaption>
+          </figure>
+
+          <figure class="bin-photo">
+            <img src="/commercial6_after_front.jpg"
+              alt="Commercial bin after cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-after">After</figcaption>
+          </figure>
+
+        </div>
+
+        <!-- COMMERCIAL SLIDE 7 -->
+
+        <div class="bin-pair">
+
+          <figure class="bin-photo">
+            <img src="/commercial7_before.jpg"
+              alt="Commercial bin before cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-before">Before</figcaption>
+          </figure>
+
+          <figure class="bin-photo">
+            <img src="/commercial7_after.jpg"
+              alt="Commercial bin after cleaning in Dumfries"
+              loading="lazy">
+            <figcaption class="bin-after">After</figcaption>
+          </figure>
+
+        </div>
+
+      </div>
+
+      <div class="bin-gallery-controls">
+
+        <button type="button" class="bin-prev"
+          aria-label="Previous commercial bin cleaning job"
+          disabled>←</button>
+
+        <span class="bin-slide-count">1 / 7</span>
+
+        <button type="button" class="bin-next"
+          aria-label="Next commercial bin cleaning job">→</button>
+
+      </div>
+
+      <div class="bin-progress" aria-hidden="true">
+        <div class="bin-progress-fill" style="width:14.2857%"></div>
+      </div>
+
+      <p class="bin-gallery-hint">
+        Swipe left or right to view more commercial bin cleaning jobs.
+      </p>
+
+    </div>
 
   </div>
 
@@ -884,50 +1234,106 @@ body.menu-open{
 
   <div class="container">
 
-    <h2>
-      Why Choose Dumfries Bin Blasters?
-    </h2>
+    <h2>Why Choose Dumfries Bin Blasters?</h2>
 
     <div class="cards">
 
       <div class="card">
-
-        <h3>
-           Local Independent Business
-        </h3>
-
+        <h3>Local Independent Business</h3>
         <p>
-          A local wheelie-bin and exterior-cleaning service covering
-          Dumfries and surrounding communities.
+          A local wheelie-bin and exterior-cleaning service
+          covering Dumfries and surrounding communities.
         </p>
-
       </div>
 
       <div class="card">
-
-        <h3>
-           Easy Online Booking
-        </h3>
-
+        <h3>Easy Online Booking</h3>
         <p>
           Residential bin cleaning can be booked through the
           Dumfries Bin Blasters online Booking Hub.
         </p>
-
       </div>
 
       <div class="card">
-
-        <h3>
-           Trusted by Local Customers
-        </h3>
-
+        <h3>Trusted by Local Customers</h3>
         <p>
           Proudly rated 5★ on Google and trusted by residential
           and commercial customers.
         </p>
-
       </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section id="reviews" class="section">
+
+  <div class="container">
+
+    <h2>Google Reviews</h2>
+
+    <p class="local-trust">★★★★★ Rated 5.0 on Google</p>
+
+    <div class="review-slider">
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>
+          “I am so impressed with the service from Bin Blasters.
+          Bins are always spotless and put back to where they belong.
+          I cannot praise them more highly and the customer service
+          is excellent. Thank you!”
+        </p>
+        <div class="review-name">— Linda A.</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>
+          “Amazing service from start to finish and always keeps
+          in touch, very reliable.”
+        </p>
+        <div class="review-name">— Mary M.</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>
+          “Great service as always! Bin always smells amazing 😍”
+        </p>
+        <div class="review-name">— Toni W.</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>
+          “Very good clean and my bins never been so clean in a
+          long time, smells great too.”
+        </p>
+        <div class="review-name">— Karen T.</div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p>
+          “Makes a great job, reasonable and very reliable 🙂”
+        </p>
+        <div class="review-name">— Diane Y.</div>
+      </div>
+
+    </div>
+
+    <div style="margin-top:18px">
+
+      <a class="button button--primary"
+        href="https://g.page/r/CfeEyhoYVESPEBM/review"
+        target="_blank" rel="noopener">
+        Google Reviews
+      </a>
 
     </div>
 
@@ -937,13 +1343,11 @@ body.menu-open{
 
 <!-- AREAS -->
 
-<section class="section">
+<section id="areas" class="section section--tint">
 
   <div class="container">
 
-    <h2>
-      Wheelie Bin Cleaning Areas
-    </h2>
+    <h2>Wheelie Bin Cleaning Areas</h2>
 
     <p class="section-intro">
       Wheelie-bin cleaning is available across Dumfries and
@@ -952,25 +1356,11 @@ body.menu-open{
 
     <ul class="area-list">
 
-      <li>
-        Dumfries &amp; Surrounding Areas
-      </li>
-
-      <li>
-        Lockerbie
-      </li>
-
-      <li>
-        Lochmaben
-      </li>
-
-      <li>
-        Thornhill
-      </li>
-
-      <li>
-        Hightae
-      </li>
+      <li>Dumfries &amp; Surrounding Areas</li>
+      <li>Lockerbie</li>
+      <li>Lochmaben</li>
+      <li>Thornhill</li>
+      <li>Hightae</li>
 
     </ul>
 
@@ -985,34 +1375,28 @@ body.menu-open{
 
 <!-- FAQ -->
 
-<section class="section section--tint">
+<section id="faq" class="section">
 
   <div class="container">
 
-    <h2>
-      Wheelie Bin Cleaning FAQs
-    </h2>
+    <h2>Wheelie Bin Cleaning FAQs</h2>
 
     <div class="cards">
 
       <div class="card">
 
-        <h3>
-          Do you clean inside and outside the bin?
-        </h3>
+        <h3>Do you clean inside and outside the bin?</h3>
 
         <p>
-          Yes. Wheelie-bin cleaning includes an internal and external
-          pressure wash and sanitising treatment.
+          Yes. Wheelie-bin cleaning includes an internal and
+          external pressure wash and sanitising treatment.
         </p>
 
       </div>
 
       <div class="card">
 
-        <h3>
-          When is my bin cleaned?
-        </h3>
+        <h3>When is my bin cleaned?</h3>
 
         <p>
           Bins are normally cleaned after your council collection.
@@ -1023,13 +1407,34 @@ body.menu-open{
 
       <div class="card">
 
-        <h3>
-          Do you clean commercial bins?
-        </h3>
+        <h3>Do you clean commercial bins?</h3>
 
         <p>
-          Yes. Commercial and large-bin cleaning is available, with
-          pricing based on bin size, quantity and frequency.
+          Yes. Commercial and large-bin cleaning is available,
+          with pricing based on bin size, quantity and frequency.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Is fresh bin scent included?</h3>
+
+        <p>
+          Fresh scent is optional on residential bin cleans and
+          can be selected when booking. Prices with fresh scent
+          are shown above.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>When do I pay?</h3>
+
+        <p>
+          Payment is due on the day of your clean by bank transfer
+          or cash, unless agreed otherwise.
         </p>
 
       </div>
@@ -1042,13 +1447,11 @@ body.menu-open{
 
 <!-- FINAL CTA -->
 
-<section class="section">
+<section class="section section--tint">
 
   <div class="container center">
 
-    <h2>
-      Ready to Get Your Bin Cleaned?
-    </h2>
+    <h2>Ready to Get Your Bin Cleaned?</h2>
 
     <p class="local-trust">
       Join hundreds of happy customers across Dumfries &amp; surrounding areas.
@@ -1059,17 +1462,12 @@ body.menu-open{
       online Booking Hub.
     </p>
 
-    <a
-      class="button button--primary"
-      href="https://book.dumfriesbinblasters.co.uk"
-    >
+    <a class="button button--primary"
+      href="https://book.dumfriesbinblasters.co.uk">
       Book Wheelie Bin Cleaning
     </a>
 
-    <a
-      class="button button--secondary"
-      href="/"
-    >
+    <a class="button button--secondary" href="/">
       Back to Main Website
     </a>
 
@@ -1085,27 +1483,13 @@ body.menu-open{
 
   <div class="container">
 
-    <p>
-      © Dumfries Bin Blasters. All rights reserved.
-    </p>
+    <p>© Dumfries Bin Blasters. All rights reserved.</p>
 
     <p class="footer-links">
 
-      <a href="/privacy.html">
-        Privacy Policy
-      </a>
-
-      |
-
-      <a href="/terms.html">
-        Terms &amp; Conditions
-      </a>
-
-      |
-
-      <a href="/cookies.html">
-        Cookie Policy
-      </a>
+      <a href="/privacy.html">Privacy Policy</a> |
+      <a href="/terms.html">Terms &amp; Conditions</a> |
+      <a href="/cookies.html">Cookie Policy</a>
 
     </p>
 
@@ -1113,44 +1497,125 @@ body.menu-open{
 
 </footer>
 
-<a
-  href="https://book.dumfriesbinblasters.co.uk"
-  class="floating-book-btn"
->
+<a href="https://book.dumfriesbinblasters.co.uk"
+  class="floating-book-btn">
   Book Now
 </a>
 
 <script>
 
+/* MOBILE MENU */
+
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
 const overlay = document.querySelector('.menu-overlay');
 
+function setMenu(open) {
+  nav.classList.toggle('open', open);
+  overlay.classList.toggle('active', open);
+  document.body.classList.toggle('menu-open', open);
+  toggle.setAttribute('aria-expanded', String(open));
+  toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+}
+
 toggle.addEventListener('click', () => {
-
-  nav.classList.toggle('open');
-  overlay.classList.toggle('active');
-  document.body.classList.toggle('menu-open');
-
+  setMenu(!nav.classList.contains('open'));
 });
 
-overlay.addEventListener('click', () => {
-
-  nav.classList.remove('open');
-  overlay.classList.remove('active');
-  document.body.classList.remove('menu-open');
-
-});
+overlay.addEventListener('click', () => setMenu(false));
 
 nav.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => setMenu(false));
+});
 
-  link.addEventListener('click', () => {
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 900) setMenu(false);
+});
 
-    nav.classList.remove('open');
-    overlay.classList.remove('active');
-    document.body.classList.remove('menu-open');
+/* INDEPENDENT RESIDENTIAL AND COMMERCIAL GALLERIES */
 
+document.querySelectorAll('.bin-gallery-block').forEach(block => {
+
+  const gallery = block.querySelector('.bin-gallery');
+  const slides = [...gallery.querySelectorAll('.bin-pair')];
+  const prev = block.querySelector('.bin-prev');
+  const next = block.querySelector('.bin-next');
+  const count = block.querySelector('.bin-slide-count');
+  const progress = block.querySelector('.bin-progress-fill');
+
+  if (!slides.length) return;
+
+  function activeIndex() {
+
+    const left = gallery.getBoundingClientRect().left;
+
+    return slides.reduce((best, slide, i) =>
+
+      Math.abs(slide.getBoundingClientRect().left - left) <
+      Math.abs(slides[best].getBoundingClientRect().left - left)
+        ? i : best, 0);
+
+  }
+
+  function update() {
+
+    const index = activeIndex();
+
+    gallery.style.height =
+      Math.ceil(slides[index].getBoundingClientRect().height) + 'px';
+
+    count.textContent =
+      (index + 1) + ' / ' + slides.length;
+
+    progress.style.width =
+      ((index + 1) / slides.length * 100) + '%';
+
+    prev.disabled = index === 0;
+    next.disabled = index === slides.length - 1;
+
+  }
+
+  function move(direction) {
+
+    const index = Math.max(
+      0,
+      Math.min(slides.length - 1, activeIndex() + direction)
+    );
+
+    const left =
+      gallery.scrollLeft +
+      slides[index].getBoundingClientRect().left -
+      gallery.getBoundingClientRect().left;
+
+    gallery.scrollTo({
+      left,
+      behavior: window.matchMedia(
+        '(prefers-reduced-motion: reduce)'
+      ).matches ? 'auto' : 'smooth'
+    });
+
+  }
+
+  prev.addEventListener('click', () => move(-1));
+  next.addEventListener('click', () => move(1));
+
+  gallery.addEventListener('scroll', update, {
+    passive:true
   });
+
+  window.addEventListener('resize', update);
+  window.addEventListener('load', update);
+
+  gallery.querySelectorAll('img').forEach(img => {
+    img.addEventListener('load', update);
+  });
+
+  if ('ResizeObserver' in window) {
+    const observer = new ResizeObserver(update);
+    slides.forEach(slide => observer.observe(slide));
+  }
+
+  update();
 
 });
 
