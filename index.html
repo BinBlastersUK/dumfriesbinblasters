@@ -86,7 +86,15 @@ h2{font-size:clamp(25px,3vw,34px);margin:0 0 12px}
 
 /* HERO */
 .hero{padding:38px 0 40px;background:radial-gradient(circle at top right,rgba(95,175,24,.18),transparent 55%),var(--bg)}
-.hero-inner{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:center;gap:34px}
+.hero-inner{
+  display:block;
+  max-width:860px;
+  text-align:center;
+}
+
+.hero-inner .hero-actions{
+  justify-content:center;
+}
 .hero h1{font-weight:900;font-size:clamp(34px,4.6vw,55px);line-height:1.08;letter-spacing:-1.5px;margin:14px 0}
 .hero-description{font-size:clamp(16px,2vw,19px);color:#e4e4e4;margin:0 0 18px}
 .hero-badge{display:inline-flex;flex-wrap:wrap;gap:7px;font-size:14px;font-weight:700;align-items:center}
@@ -217,7 +225,6 @@ h2{font-size:clamp(25px,3vw,34px);margin:0 0 12px}
         <a class="button button--secondary" href="https://book.dumfriesbinblasters.co.uk">Book or Request a Quote</a>
       </div>
     </div>
-    <img class="brand-logo" src="/6C9A3DC4-32FE-4977-8E44-3F19CE8661DC.jpeg" width="874" height="672" alt="Dumfries Bin Blasters">
   </div>
 </section>
 
