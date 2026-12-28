@@ -607,9 +607,9 @@ body.menu-open{
 }
 
 .gutter-photo{
-  background:#ffffff;
+  background:transparent;
   border-radius:18px;
-  padding:10px;
+  padding:0;
   overflow:hidden;
 }
 
@@ -626,11 +626,11 @@ body.menu-open{
 }
 
 .gutter-photo .gutter-before{
-  color:#b42318;
+  color:#ff7777;
 }
 
 .gutter-photo .gutter-after{
-  color:#347a0c;
+  color:#7ed321;
 }
 
 .gutter-gallery-controls{
@@ -672,8 +672,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const next = document.querySelector('.gutter-next');
   const counter = document.querySelector('.gutter-slide-count');
 
-  if(prev) prev.textContent = '‹';
-  if(next) next.textContent = '›';
+  if(prev) prev.textContent = '←';
+  if(next) next.textContent = '→';
 
   if(counter){
 
