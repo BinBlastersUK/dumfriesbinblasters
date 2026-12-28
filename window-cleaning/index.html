@@ -710,7 +710,7 @@ document.addEventListener('DOMContentLoaded', () => {
           ? index : closest, 0);
     }
 
-    function update(){
+        function update(){
       const index = currentSlide();
       const text = `${index + 1} of ${slides.length}`;
 
@@ -720,7 +720,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
       prev.disabled = index === 0;
       next.disabled = index === slides.length - 1;
+
+      if(gallery.id === 'residential-gallery'){
+        gallery.style.height =
+          Math.ceil(slides[index].getBoundingClientRect().height) + 'px';
+      }
     }
+
+    if(gallery.id === 'residential-gallery'){
+      const observer = new ResizeObserver(update);
+      slides.forEach(slide => observer.observe(slide));
+    }#
 
     function move(direction){
       const index = Math.max(0, Math.min(
@@ -999,17 +1009,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
 </section>
 
-<!-- BEFORE AFTER -->
+<!-- RESIDENTIAL WINDOW CLEANING GALLERY -->
 
 <section class="section section--tint">
 
   <div class="container">
 
-        <h2>Residential Window Cleaning</h2>
+    <h2>Residential Window Cleaning</h2>
 
-    <h3>Before &amp; After</h3>
-
-    <div class="window-gallery">
+    <div id="residential-gallery"
+      class="window-gallery finished-gallery"
+      role="region"
+      aria-label="Residential window cleaning photographs"
+      tabindex="0"
+      style="align-items:flex-start;overflow-y:hidden;">
 
       <div class="window-pair">
 
@@ -1042,19 +1055,6 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
 
       </div>
-
-    </div>
-
-    <h3 class="gallery-subheading">
-      Completed Cleans
-    </h3>
-
-    <p class="section-intro">
-      Exterior glass and frames cleaned using professional
-      pure-water window cleaning equipment.
-    </p>
-
-    <div class="finished-gallery">
 
       <div class="finished-card">
 
