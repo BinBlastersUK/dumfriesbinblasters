@@ -730,7 +730,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if(gallery.id === 'residential-gallery'){
       const observer = new ResizeObserver(update);
       slides.forEach(slide => observer.observe(slide));
-    }#
+    }
 
     function move(direction){
       const index = Math.max(0, Math.min(
@@ -1018,43 +1018,11 @@ document.addEventListener('DOMContentLoaded', () => {
     <h2>Residential Window Cleaning</h2>
 
     <div id="residential-gallery"
-      class="window-gallery finished-gallery"
+      class="finished-gallery"
       role="region"
       aria-label="Residential window cleaning photographs"
       tabindex="0"
       style="align-items:flex-start;overflow-y:hidden;">
-
-      <div class="window-pair">
-
-        <div class="window-gallery-card">
-
-          <span class="window-label window-label--before">
-            Before
-          </span>
-
-          <img
-            src="window-cleaning-dumfries-before.webp"
-            alt="Property before professional window cleaning in Dumfries"
-            loading="lazy"
-          >
-
-        </div>
-
-        <div class="window-gallery-card">
-
-          <span class="window-label window-label--after">
-            After
-          </span>
-
-          <img
-            src="window-cleaning-dumfries-after.webp"
-            alt="Property after professional window cleaning in Dumfries"
-            loading="lazy"
-          >
-
-        </div>
-
-      </div>
 
       <div class="finished-card">
 
@@ -1073,6 +1041,36 @@ document.addEventListener('DOMContentLoaded', () => {
           alt="Finished exterior window cleaning on a residential property in Dumfries"
           loading="lazy"
         >
+
+      </div>
+
+      <div class="finished-card window-gallery-card">
+
+        <img
+          src="window-cleaning-dumfries-before.webp"
+          alt="Residential property before window cleaning in Dumfries"
+          loading="lazy"
+          style="object-fit:contain;"
+        >
+
+        <span class="window-label window-label--before">
+          Before
+        </span>
+
+      </div>
+
+      <div class="finished-card window-gallery-card">
+
+        <img
+          src="window-cleaning-dumfries-after.webp"
+          alt="Residential property after window cleaning in Dumfries"
+          loading="lazy"
+          style="object-fit:contain;"
+        >
+
+        <span class="window-label window-label--after">
+          After
+        </span>
 
       </div>
 
