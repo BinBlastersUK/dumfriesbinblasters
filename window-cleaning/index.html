@@ -603,10 +603,34 @@ body.menu-open{
 .service-photo,
 .window-gallery-card,
 .finished-card{
-  background:#ffffff;
+  background:transparent;
   border:0;
   border-radius:18px;
-  padding:10px;
+  padding:0;
+  box-shadow:none;
+}
+
+.window-gallery-card{
+  display:flex;
+  flex-direction:column;
+}
+
+.window-gallery-card .window-label{
+  position:static;
+  order:1;
+  background:transparent;
+  text-align:center;
+  padding:10px 0;
+  font-size:16px;
+  font-weight:900;
+}
+
+.window-gallery-card .window-label--before{
+  color:#ff7777;
+}
+
+.window-gallery-card .window-label--after{
+  color:#7ed321;
 }
 
 .finished-gallery .finished-card img{
@@ -666,9 +690,9 @@ document.addEventListener('DOMContentLoaded', () => {
     controls.className = 'gallery-controls';
 
     controls.innerHTML = `
-      <button type="button" class="gallery-arrow" aria-label="Previous slide">‹</button>
-      <span class="gallery-counter" aria-live="polite"></span>
-      <button type="button" class="gallery-arrow" aria-label="Next slide">›</button>
+      <button type="button" class="gallery-arrow" aria-label="Previous slide">←</button>
+<span class="gallery-counter" aria-live="polite"></span>
+<button type="button" class="gallery-arrow" aria-label="Next slide">→</button>
     `;
 
     gallery.after(controls);
