@@ -531,33 +531,40 @@ body.menu-open{
   display:none;
 }
 
+.fascia-gallery .fascia-job{
+  background:transparent;
+  border:0;
+  padding:0;
+}
+
 .fascia-gallery .gallery-item{
-  background:#ffffff;
+  background:transparent;
   border-radius:18px;
-  padding:10px;
+  padding:0;
 }
 
 .fascia-gallery .gallery-item img{
-  width:100%;
-  aspect-ratio:3 / 4;
+  display:block;
+  width:auto;
+  max-width:100%;
   height:auto;
-  min-height:0;
-  max-height:none;
-  object-fit:cover;
-  object-position:center;
+  max-height:620px;
+  object-fit:contain;
+  margin:0 auto;
   border-radius:14px;
 }
 
 .fascia-gallery .gallery-item figcaption{
-  color:#111111;
+  color:#ffffff;
+  font-size:16px;
 }
 
 .fascia-gallery .gallery-item:has(img[src*="-before"]) figcaption{
-  color:#b42318;
+  color:#ff6b6b;
 }
 
 .fascia-gallery .gallery-item:has(img[src*="-after"]) figcaption{
-  color:#347a0c;
+  color:#7ed321;
 }
 
 .gallery-controls{
@@ -913,48 +920,45 @@ document.addEventListener('DOMContentLoaded', () => {
 
     </p>
 
-<div class="fascia-gallery">
+<div class="fascia-gallery"
+     role="region"
+     aria-label="Fascia and soffit cleaning photographs"
+     tabindex="0">
 
-  <!-- SLIDE 1: BEFORE AND AFTER -->
   <div class="fascia-job">
-    <div class="fascia-photos">
-
-      <figure class="gallery-item">
-        <img src="fascia-soffit-cleaning-dumfries-before.jpg"
-             alt="Dirty fascia, soffit and guttering before cleaning in Dumfries"
-             loading="lazy">
-        <figcaption>Before</figcaption>
-      </figure>
-
-      <figure class="gallery-item">
-        <img src="fascia-soffit-cleaning-dumfries-after.jpg"
-             alt="Fascia, soffit and guttering after cleaning in Dumfries"
-             loading="lazy">
-        <figcaption>After</figcaption>
-      </figure>
-
-    </div>
+    <figure class="gallery-item">
+      <img src="fascia-soffit-cleaning-dumfries-before.jpg"
+           alt="Fascia and soffit before cleaning in Dumfries"
+           loading="lazy">
+      <figcaption>Before</figcaption>
+    </figure>
   </div>
 
-  <!-- SLIDE 2: FINISHED RESULTS -->
   <div class="fascia-job">
-    <div class="fascia-photos">
+    <figure class="gallery-item">
+      <img src="fascia-soffit-cleaning-dumfries-after.jpg"
+           alt="Fascia and soffit after cleaning in Dumfries"
+           loading="lazy">
+      <figcaption>After</figcaption>
+    </figure>
+  </div>
 
-      <figure class="gallery-item">
-        <img src="fascia-soffit-cleaning-dumfries-finished.jpg"
-             alt="Finished fascia, soffit and gutter cleaning in Dumfries"
-             loading="lazy">
-        <figcaption>Finished Result</figcaption>
-      </figure>
+  <div class="fascia-job">
+    <figure class="gallery-item">
+      <img src="fascia-soffit-cleaning-dumfries-finished.jpg"
+           alt="Completed fascia and soffit cleaning in Dumfries"
+           loading="lazy">
+      <figcaption>Finished Result</figcaption>
+    </figure>
+  </div>
 
-      <figure class="gallery-item">
-        <img src="fascia-soffit-cleaning-dumfries-after-detail.jpg"
-             alt="Clean fascia and soffit detail after exterior cleaning in Dumfries"
-             loading="lazy">
-        <figcaption>Finished Detail</figcaption>
-      </figure>
-
-    </div>
+  <div class="fascia-job">
+    <figure class="gallery-item">
+      <img src="fascia-soffit-cleaning-dumfries-after-detail.jpg"
+           alt="Close-up of cleaned fascia and soffit surfaces"
+           loading="lazy">
+      <figcaption>Finished Detail</figcaption>
+    </figure>
   </div>
 
 </div>
