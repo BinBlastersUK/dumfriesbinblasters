@@ -520,7 +520,148 @@ body.menu-open{
 
 }
 
+/* CONSISTENT FASCIA GALLERY STYLING */
+
+.fascia-gallery{
+  scrollbar-width:none;
+  padding-bottom:0;
+}
+
+.fascia-gallery::-webkit-scrollbar{
+  display:none;
+}
+
+.fascia-gallery .gallery-item{
+  background:#ffffff;
+  border-radius:18px;
+  padding:10px;
+}
+
+.fascia-gallery .gallery-item img{
+  width:100%;
+  aspect-ratio:3 / 4;
+  height:auto;
+  min-height:0;
+  max-height:none;
+  object-fit:cover;
+  object-position:center;
+  border-radius:14px;
+}
+
+.fascia-gallery .gallery-item figcaption{
+  color:#111111;
+}
+
+.fascia-gallery .gallery-item:has(img[src*="-before"]) figcaption{
+  color:#b42318;
+}
+
+.fascia-gallery .gallery-item:has(img[src*="-after"]) figcaption{
+  color:#347a0c;
+}
+
+.gallery-controls{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:18px;
+  margin-top:22px;
+}
+
+.gallery-arrow{
+  background:var(--green);
+  color:#ffffff;
+  border:0;
+  border-radius:50%;
+  width:42px;
+  height:42px;
+  font-size:24px;
+  font-weight:900;
+  cursor:pointer;
+}
+
+.gallery-arrow:disabled{
+  opacity:.4;
+  cursor:default;
+}
+
+.gallery-counter{
+  font-size:14px;
+  font-weight:700;
+  color:#d4d4d4;
+}
+
 </style>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+  document.querySelectorAll('.fascia-gallery').forEach(gallery => {
+
+    const slides = Array.from(gallery.children);
+
+    if(slides.length < 2) return;
+
+    const controls = document.createElement('div');
+    controls.className = 'gallery-controls';
+
+    controls.innerHTML = `
+      <button type="button" class="gallery-arrow" aria-label="Previous slide">‹</button>
+      <span class="gallery-counter" aria-live="polite"></span>
+      <button type="button" class="gallery-arrow" aria-label="Next slide">›</button>
+    `;
+
+    gallery.after(controls);
+
+    const [prev, counter, next] = controls.children;
+
+    function position(slide){
+      return slide.offsetLeft - slides[0].offsetLeft;
+    }
+
+    function currentSlide(){
+      return slides.reduce((closest, slide, index) =>
+        Math.abs(position(slide) - gallery.scrollLeft) <
+        Math.abs(position(slides[closest]) - gallery.scrollLeft)
+          ? index : closest, 0);
+    }
+
+    function update(){
+      const index = currentSlide();
+      const text = `${index + 1} of ${slides.length}`;
+
+      if(counter.textContent !== text){
+        counter.textContent = text;
+      }
+
+      prev.disabled = index === 0;
+      next.disabled = index === slides.length - 1;
+    }
+
+    function move(direction){
+      const index = Math.max(0, Math.min(
+        slides.length - 1,
+        currentSlide() + direction
+      ));
+
+      gallery.scrollTo({
+        left:position(slides[index]),
+        behavior:'smooth'
+      });
+    }
+
+    prev.addEventListener('click', () => move(-1));
+    next.addEventListener('click', () => move(1));
+
+    gallery.addEventListener('scroll', update);
+    window.addEventListener('resize', update);
+
+    update();
+
+  });
+
+});
+</script>
 
 </head>
 
