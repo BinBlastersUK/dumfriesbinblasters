@@ -495,12 +495,7 @@ section[id]{scroll-margin-top:90px}
 }
 
 .bin-progress{
-  width:100%;
-  height:5px;
-  background:#333;
-  border-radius:10px;
-  margin-top:16px;
-  overflow:hidden;
+  display:none;
 }
 
 .bin-progress-fill{
@@ -1663,8 +1658,8 @@ document.querySelectorAll('.bin-gallery-block').forEach(block => {
     gallery.style.height =
       Math.ceil(slides[index].getBoundingClientRect().height) + 'px';
 
-    count.textContent =
-      (index + 1) + ' / ' + slides.length;
+        count.textContent =
+      (index + 1) + ' of ' + slides.length;
 
     progress.style.width =
       ((index + 1) / slides.length * 100) + '%';
