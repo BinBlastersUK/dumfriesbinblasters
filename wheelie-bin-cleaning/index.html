@@ -266,10 +266,50 @@ section[id]{scroll-margin-top:90px}
 
 .pricing-action{margin-top:24px}
 
-@media(min-width:620px){
-  .regular-prices{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-  }
+/* PRICING CARD LAYOUT */
+
+.regular-prices,
+.one-off-prices{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+}
+
+.regular-prices .card,
+.one-off-prices .card{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  padding:18px;
+}
+
+.regular-prices .card{
+  position:relative;
+  padding-top:36px;
+}
+
+.regular-prices .card:first-child{
+  border-color:var(--green);
+}
+
+.regular-prices .popular{
+  position:absolute;
+  top:12px;
+  left:12px;
+  margin:0;
+  font-size:11px;
+}
+
+.regular-prices h3,
+.one-off-prices h3{
+  margin:0 0 10px;
+  line-height:1.25;
+}
+
+.regular-prices .scent-price,
+.one-off-prices .scent-price{
+  margin:auto 0 0;
+  padding-top:10px;
+  border-top:1px solid #333;
 }
 
 @media(min-width:1000px){
@@ -278,6 +318,48 @@ section[id]{scroll-margin-top:90px}
   }
 }
 
+@media(max-width:619px){
+  .regular-prices .card,
+  .one-off-prices .card{
+    padding:12px;
+  }
+
+  .regular-prices .card{
+    padding-top:34px;
+  }
+
+  .regular-prices h3,
+  .one-off-prices h3{
+    font-size:16px;
+    min-height:2.5em;
+  }
+
+  .regular-prices .price,
+  .one-off-prices .price{
+    font-size:28px;
+  }
+
+  .regular-prices .price-unit{
+    display:block;
+    font-size:12px;
+  }
+
+  .regular-prices .card p,
+  .one-off-prices .card p{
+    font-size:13px;
+  }
+
+  .regular-prices .card .popular{
+    font-size:10px;
+  }
+}
+
+@media(max-width:359px){
+  .regular-prices,
+  .one-off-prices{
+    grid-template-columns:1fr;
+  }
+}
 /* CHECK LIST */
 
 .check-list{
@@ -862,7 +944,7 @@ body.menu-open{overflow:hidden}
 
     <h3 class="price-heading">One-Off Cleaning</h3>
 
-    <div class="cards">
+    <div class="cards one-off-prices">
 
       <div class="card">
 
